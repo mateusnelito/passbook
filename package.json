@@ -1,0 +1,31 @@
+{
+	"name": "passbook",
+	"version": "1.0.0",
+	"engines": {
+		"node": "^26.15.0"
+	},
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "tsx --watch --env-file=.env src/index.ts",
+		"build": "tsdown",
+		"start": "node --env-file .env dist/index.mjs"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "^12.29.0",
+			"onFail": "download"
+		}
+	},
+	"type": "module",
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@types/node": "^26.6.12",
+		"tsdown": "^0.23.10",
+		"tsx": "^4.23.16"
+	}
+}
